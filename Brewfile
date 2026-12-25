@@ -38,9 +38,10 @@ cask "karabiner-elements"
 cask "rectangle"
 cask "alt-tab"
 cask "maccy"
+cask "bitwarden"
 
 # --- App ---
-cask "arc"
+cask "thebrowsercompany-dia"
 cask "google-chrome"
 cask "slack"
 cask "discord"
