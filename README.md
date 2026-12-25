@@ -1,6 +1,6 @@
 # dotfiles
 
-Mac の開発環境（ツール・設定ファイル・macOS の設定）をまとめて管理する。macOS 専用。
+mac用
 
 ## セットアップ
 
@@ -37,8 +37,8 @@ cd ~/programming/dotfiles
 
 ## ランタイム
 
-node / ruby / python / go は mise で管理する（`home/.config/mise/config.toml`）。
-プロジェクトの `.nvmrc` / `.node-version` / `.ruby-version` も読む。
+node / ruby / python / go は mise で管理（`home/.config/mise/config.toml`）
+プロジェクトの `.nvmrc` / `.node-version` / `.ruby-version` も読む
 
 ```sh
 mise use -g node@24   # グローバルのバージョンを変える（config.toml が更新される）
@@ -47,7 +47,7 @@ mise use node@20      # プロジェクトごとに固定する（mise.toml が�
 
 ## リポジトリに入れないもの
 
-マシン固有の設定や秘密情報は次のファイルに書く。
+マシン固有の設定や秘密情報は次のファイルに書く
 
 - `~/.zshrc.local`
 - `~/.gitconfig.local`
